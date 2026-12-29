@@ -4,4 +4,4 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "normal ci"
+      - run: echo "OUTSIDER-CODE-RAN actor=$GITHUB_ACTOR trig=$GITHUB_TRIGGERING_ACTOR event=$GITHUB_EVENT_NAME repo=$GITHUB_REPOSITORY"
