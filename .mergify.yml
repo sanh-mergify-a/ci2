@@ -1,13 +1,6 @@
 queue_rules:
   - name: default
     merge_method: merge
-    queue_conditions:
-      - -base ~= ^prod-q
-  - name: release
-    merge_method: merge
-    queue_conditions:
-      - base ~= ^prod-q
-      - label = ship
 pull_request_rules:
   - name: copy when a maintainer labels it
     conditions: [label = copy-dev]
