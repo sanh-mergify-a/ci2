@@ -1,13 +1,6 @@
-merge_queue: {}
 queue_rules:
   - name: default
-    merge_method: merge-batch
-    queue_conditions: []
-    merge_conditions: []
-conflict_resolvers:
-  - auto: true
-  - paths: ['**/*.txt']
-    strategy: union
+    merge_method: merge
 pull_request_rules:
   - name: copy when a maintainer labels it
     conditions: [label = copy-dev]
