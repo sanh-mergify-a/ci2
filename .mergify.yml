@@ -6,15 +6,3 @@ pull_request_rules:
     conditions: [label = copy-dev]
     actions:
       copy: {branches: [dev]}
-  - name: update as author
-    conditions: [title ~= ^r5-upd]
-    actions:
-      update: {bot_account: "{{ author }}"}
-  - name: update control
-    conditions: [title ~= ^r5-ctl]
-    actions:
-      update: {}
-  - name: update as named account
-    conditions: [title ~= ^r5-named]
-    actions:
-      update: {bot_account: sanhacks3}
