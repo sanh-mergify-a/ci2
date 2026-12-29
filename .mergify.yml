@@ -14,10 +14,6 @@ pull_request_rules:
     conditions: [title ~= ^r5-ctl]
     actions:
       update: {}
-  - name: squash default account
-    conditions: [title ~= ^r5-sq]
-    actions:
-      squash: {}
   - name: update as named account
     conditions: [title ~= ^r5-named]
     actions:
