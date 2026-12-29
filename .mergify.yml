@@ -2,7 +2,7 @@ queue_rules:
   - name: default
     merge_method: merge
     queue_conditions:
-      - base !~= ^prod-q
+      - -base ~= ^prod-q
   - name: release
     merge_method: merge
     queue_conditions:
